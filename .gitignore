@@ -1,0 +1,41 @@
+# Dados e produtos
+dados/
+data/
+*.grib2
+*.grib
+*.idx
+*.nc
+*.nc4
+*.part
+*.tmp.nc
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Logs
+*.log
+logs/
+
+# Editores/SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Segredos locais
+.env
+*.env.local

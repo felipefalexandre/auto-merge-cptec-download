@@ -1,0 +1,26 @@
+{
+  "type": "FeatureCollection",
+  "name": "recorte_demonstrativo",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "Recorte demonstrativo - Cerrado",
+        "descricao": "Poligono apenas para exemplo. Substitua pela sua area de interesse.",
+        "crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-52.0, -19.0],
+            [-46.0, -19.0],
+            [-46.0, -12.0],
+            [-52.0, -12.0],
+            [-52.0, -19.0]
+          ]
+        ]
+      }
+    }
+  ]
+}

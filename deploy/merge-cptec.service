@@ -1,0 +1,20 @@
+[Unit]
+Description=Baixa e converte a chuva diária MERGE/CPTEC para NetCDF
+Documentation=https://github.com/felipefalexandre/auto-merge-cptec-download
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=merge
+Group=merge
+EnvironmentFile=-/etc/merge-cptec.env
+ExecStart=/opt/auto-merge-cptec/deploy/run-merge.sh
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+TimeoutStartSec=2h
+
+# Ajuste os caminhos conforme a instalação. Exemplo:
+# ProtectHome=true
+# ReadWritePaths=/dados/merge

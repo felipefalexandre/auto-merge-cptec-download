@@ -1,0 +1,8 @@
+include README.md
+include LICENSE
+include requirements.txt
+include requirements-dev.txt
+recursive-include docs *.md *.png *.jpg *.jpeg *.webp
+recursive-include examples *
+recursive-include deploy *
+recursive-include tests *.py

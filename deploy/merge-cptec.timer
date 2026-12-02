@@ -1,0 +1,12 @@
+[Unit]
+Description=Executa o download diário do MERGE/CPTEC
+
+[Timer]
+# Todos os dias às 06:30 (horário local do servidor).
+# O MERGE costuma publicar o dia anterior; ajuste se necessário.
+OnCalendar=*-*-* 06:30:00
+Persistent=true
+RandomizedDelaySec=15m
+
+[Install]
+WantedBy=timers.target

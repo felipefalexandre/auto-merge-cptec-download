@@ -1,0 +1,9 @@
+# Exemplo de crontab (usuário que executa o script).
+# Roda todos os dias às 06:30 e baixa o dia anterior.
+#
+# Edite os caminhos e o recorte. O flock evita duas execuções simultâneas.
+SHELL=/bin/bash
+PATH=/usr/local/bin:/usr/bin:/bin
+MAILTO=""
+
+30 6 * * * cd /opt/auto-merge-cptec && /usr/bin/flock -n /tmp/merge-cptec.lock .venv/bin/merge-cptec --output-dir /dados/merge --append --lonlatbox -74 -34 -34 6 >> /dados/merge/cron.log 2>&1
